@@ -1,6 +1,6 @@
 "use client";
 
-import React, { FC } from "react";
+import React, { FC, useId, useEffect, useState } from "react";
 
 interface TextVideoMaskProps {
   text?: string;
@@ -19,14 +19,26 @@ export default function TextVideoMask({
   fontFamily = "Inter, sans-serif",
   backgroundColor = "transparent",
 }: TextVideoMaskProps) {
+  const id = useId();
+  const maskId = `mask-${id.replace(/:/g, "")}`;
+  const [isClient, setIsClient] = useState(false);
+
+  useEffect(() => {
+    setIsClient(true);
+  }, []);
+
   return (
     <div 
       className="relative w-full h-full flex items-center justify-center overflow-hidden" 
       style={{ backgroundColor }}
     >
-      <svg className="absolute w-full h-full opacity-0 pointer-events-none">
+      <svg 
+        className="absolute inset-0 w-full h-full pointer-events-none" 
+        aria-hidden="true"
+        style={{ width: 0, height: 0, position: 'absolute' }}
+      >
         <defs>
-          <mask id="hero-text-mask" maskUnits="userSpaceOnUse">
+          <mask id={maskId} maskUnits="userSpaceOnUse">
             <rect width="100%" height="100%" fill="black" />
             <text
               x="50%"
@@ -48,18 +60,20 @@ export default function TextVideoMask({
           </mask>
         </defs>
       </svg>
-      <video
-        src={videoSrc}
-        autoPlay
-        loop
-        muted
-        playsInline
-        className="absolute inset-0 w-full h-full object-cover"
-        style={{
-          maskImage: "url(#hero-text-mask)",
-          WebkitMaskImage: "url(#hero-text-mask)",
-        } as React.CSSProperties}
-      />
+      {isClient && (
+        <video
+          src={videoSrc}
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover"
+          style={{
+            maskImage: `url(#${maskId})`,
+            WebkitMaskImage: `url(#${maskId})`,
+          } as React.CSSProperties}
+        />
+      )}
     </div>
   );
 }
