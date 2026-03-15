@@ -11,15 +11,15 @@ const outfit = OutfitFont({
 });
 
 export const metadata: Metadata = {
-  title: "IJ Studios | Premium Video Editing & Motion Graphics in Noida",
-  description: "High-end cinematic video editing, motion graphics, and color grading studio based in Noida, India. Transforming narratives for global brands like Samsung and Amazon.",
-  keywords: ["video editing noida", "motion graphics india", "commercial video editor", "IJ Studios", "cinematic editing services"],
-  authors: [{ name: "IJ Studios" }],
+  title: "IJ STORIES | Premium Video Production & Visual Narratives",
+  description: "High-end cinematic video editing, motion graphics, and storytelling studio. Transforming narratives for global brands.",
+  keywords: ["video editing", "motion graphics", "commercial video editor", "IJ Stories", "visual narratives"],
+  authors: [{ name: "IJ Stories" }],
   openGraph: {
-    title: "IJ Studios | Premium Video Production",
-    description: "Redefining visual narratives through motion and rhythm. Located in Noida.",
-    url: "https://ijstudios.in",
-    siteName: "IJ Studios",
+    title: "IJ STORIES | Visual Narratives",
+    description: "Redefining visual narratives through motion and rhythm.",
+    url: "https://ijstories.in",
+    siteName: "IJ Stories",
     locale: "en_IN",
     type: "website",
   },
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "name": "IJ Studios",
-  "image": "https://ijstudios.in/logo.png",
-  "description": "Premium video editing and motion graphics studio in Noida.",
+  "name": "IJ Stories",
+  "image": "https://ijstories.in/logo.png",
+  "description": "Premium video editing and motion graphics studio.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Noida",
@@ -48,7 +48,7 @@ const jsonLd = {
     "latitude": 28.5355,
     "longitude": 77.3910
   },
-  "url": "https://ijstudios.in",
+  "url": "https://ijstories.in",
   "priceRange": "$$$"
 };
 

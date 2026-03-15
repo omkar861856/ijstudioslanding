@@ -23,28 +23,6 @@ export default function Work() {
 
         <ReelCarousel />
 
-        <div className="grid md:grid-cols-2 gap-12 mt-32">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            className="aspect-square bg-[#111] rounded-3xl p-12 flex flex-col justify-end group cursor-pointer"
-          >
-            <div className="text-[10px] uppercase tracking-widest text-primary mb-4">Branding</div>
-            <h3 className="text-4xl font-black uppercase tracking-tight group-hover:text-primary transition-colors">Digital Identity for Samsung</h3>
-          </motion.div>
-          
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-            className="aspect-square bg-[#111] rounded-3xl p-12 flex flex-col justify-end group cursor-pointer"
-          >
-            <div className="text-[10px] uppercase tracking-widest text-primary mb-4">Motion</div>
-            <h3 className="text-4xl font-black uppercase tracking-tight group-hover:text-primary transition-colors">Campaign Motion for Amazon</h3>
-          </motion.div>
-        </div>
       </div>
     </section>
   );

@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const testimonials = [
   {
-    quote: "“Working with IJ Studios completely transformed our brand journey. The process was smooth, transparent, and exceeded our expectations.”",
+    quote: "“Working with IJ Stories completely transformed our brand journey. The process was smooth, transparent, and exceeded our expectations.”",
     author: "Alex Morgan",
     role: "Marketing Director, Samsung"
   },

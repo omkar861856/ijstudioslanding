@@ -36,7 +36,7 @@ export default function Navigation() {
               />
             </svg>
           </div>
-          <span className="text-2xl font-black tracking-tighter uppercase italic">IJ Studios</span>
+          <span className="text-2xl font-black tracking-tighter uppercase italic">IJ STORIES</span>
         </motion.div>
         
         <motion.div 
@@ -52,13 +52,6 @@ export default function Navigation() {
       <div className="flex items-center gap-4 md:gap-8">
         <div className="hidden lg:flex items-center gap-8 uppercase text-[12px] font-bold tracking-widest">
           <FeaturedReel />
-          <motion.a 
-            href="/#services" 
-            whileHover={{ y: -2 }}
-            className="hover:text-primary transition-colors cursor-pointer"
-          >
-            ( SERVICES )
-          </motion.a>
           <motion.a 
             href="/#work" 
             whileHover={{ y: -2 }}
@@ -120,7 +113,6 @@ export default function Navigation() {
             className="absolute top-0 left-0 w-full bg-[#050505] p-6 pt-32 flex flex-col gap-8 border-b border-white/10 lg:hidden shadow-2xl"
           >
             {[
-              { label: "SERVICES", href: "/#services" },
               { label: "WORK", href: "/#work" },
               { label: "PRICING", href: "/#pricing" },
               { label: "BLOG", href: "/#blog" },

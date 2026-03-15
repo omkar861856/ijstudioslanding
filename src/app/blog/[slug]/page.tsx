@@ -16,7 +16,7 @@ const mockPosts = {
       <p>As we head into 2025, the convergence of AI and procedural systems is fundamentally altering how motion designers approach their craft. No longer tethered to manually keyframing every curve, artists are now orchestrating systems that respond to music, data, and user interaction in real-time.</p>
       
       <h3>AI as a Creative Partner</h3>
-      <p>The role of AI in motion design has shifted from a novelty to a necessity. Whether it's for generative textures or predictive animation curves, AI is allowing studios like IJ Studios to push the boundaries of what's possible in a fraction of the time.</p>
+      <p>The role of AI in motion design has shifted from a novelty to a necessity. Whether it's for generative textures or predictive animation curves, AI is allowing teams like IJ Stories to push the boundaries of what's possible in a fraction of the time.</p>
       
       <h2>Rhythm and Emotion</h2>
       <p>Despite the technological leaps, the core of motion remains the same: emotion. The rhythm of a cut, the tension in an ease, and the harmony of color still define the success of a brand film.</p>
@@ -31,7 +31,7 @@ const mockPosts = {
       <p>Typography is often mistaken as a purely functional choice. In reality, it is the visual voice of your brand. The weight of a stroke or the width of a character can convey authority, playfulness, or luxury without a single word being spoken.</p>
       
       <h3>The Emotional Signature</h3>
-      <p>At IJ Studios, we treat typography as a living element. In motion work, how a word enters the frame—its pace, its trajectory—is as important as the typeface itself.</p>
+      <p>At IJ Stories, we treat typography as a living element. In motion work, how a word enters the frame—its pace, its trajectory—is as important as the typeface itself.</p>
       
       <h2>Consistency Across Media</h2>
       <p>With brands showing up on everything from 4K displays to smartwatches, maintaining a consistent typographic identity is a technical and creative challenge that defines modern design.</p>

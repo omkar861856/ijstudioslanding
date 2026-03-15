@@ -17,7 +17,7 @@ export default function About() {
               className="text-[10px] uppercase tracking-[0.3em] text-primary mb-4 flex items-center gap-4"
             >
               <span className="w-8 h-[1px] bg-primary"></span>
-              ABOUT IJ STUDIOS
+              ABOUT IJ STORIES
             </motion.div>
             <motion.h2 
               className="text-3xl sm:text-4xl md:text-7xl font-black italic max-w-4xl leading-tight"
@@ -39,7 +39,7 @@ export default function About() {
               viewport={{ once: true }}
               transition={{ delay: 0.4 }}
             >
-              At IJ Studios, we transform the way growing brands and global giants show up across modern Media. From motion graphics to commercial editing, our healthy obsession with movement captures the heart of your brand.
+              At IJ Stories, we transform the way growing brands and global giants show up across modern Media. From motion graphics to commercial editing, our healthy obsession with movement captures the heart of your brand.
             </motion.p>
             
             <motion.div
@@ -49,9 +49,6 @@ export default function About() {
               transition={{ delay: 0.6 }}
               className="flex items-center gap-4 sm:gap-6"
             >
-              <button className="text-xs sm:text-sm font-bold tracking-widest uppercase border-b border-primary text-primary pb-1 hover:text-white hover:border-white transition-all">
-                DOWNLOAD RESUME
-              </button>
               <span className="text-[10px] text-white/30 tracking-widest uppercase italic sm:not-italic">[ EST. 2012 ]</span>
             </motion.div>
           </div>

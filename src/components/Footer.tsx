@@ -49,7 +49,7 @@ export default function Footer() {
         </div>
 
         <div className="flex justify-between items-center text-[10px] uppercase tracking-widest text-white/20 border-t border-white/5 pt-10">
-          <div>©2025 IJ Studios</div>
+          <div>©2025 IJ STORIES</div>
           <div className="flex gap-4">
             <span>All rights reserved</span>
             <span>Privacy Policy</span>

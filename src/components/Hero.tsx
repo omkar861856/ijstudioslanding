@@ -1,69 +1,68 @@
 "use client";
 
 import { motion } from "framer-motion";
-import TextVideoMask from "./TextVideoMask";
+import BentoGallery from "./BentoGallery";
 import MotionFeed from "./MotionFeed";
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex flex-col justify-center items-center px-6 md:px-12 py-32 md:py-20 overflow-hidden bg-black">
-      <div className="max-w-[1400px] w-full z-10 grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+    <section className="relative min-h-screen pt-40 pb-20 px-6 md:px-12 bg-black overflow-hidden">
+      <div className="max-w-[1400px] mx-auto z-10 flex flex-col gap-20">
         
-        <div className="lg:col-span-8 flex flex-col gap-12">
-          <motion.div 
-            className="w-full h-[15vh] sm:h-[20vh] md:h-[30vh]"
-            initial={{ y: 100, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-          >
-            <div className="scale-100 sm:scale-110 md:scale-125 origin-left">
-              <TextVideoMask text="IJ STUDIOS" fontSize="12vw" />
-            </div>
-          </motion.div>
+        {/* Brand Header */}
+        <motion.div 
+          initial={{ opacity: 0, y: 50 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
+          className="w-full"
+        >
+          <h1 className="text-[18vw] md:text-[14vw] font-black italic tracking-tighter leading-[0.75] uppercase text-white">
+            IJ STORIES
+          </h1>
+        </motion.div>
 
-          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-end">
+        {/* Dynamic Content Grid */}
+        <div className="grid lg:grid-cols-12 gap-12 lg:gap-24 items-start">
+          
+          {/* Bento Gallery (Main Visual) */}
+          <div className="lg:col-span-8 w-full">
+            <BentoGallery />
+          </div>
+
+          {/* Side Info & Motion Feed */}
+          <div className="lg:col-span-4 flex flex-col gap-16 lg:sticky lg:top-40">
             <motion.div 
-              className="flex flex-col gap-6 md:gap-8"
-              initial={{ x: -20, opacity: 0 }}
+              className="flex flex-col gap-8"
+              initial={{ x: 20, opacity: 0 }}
               animate={{ x: 0, opacity: 1 }}
               transition={{ delay: 0.5, duration: 0.8 }}
             >
-              <p className="text-xl sm:text-2xl md:text-3xl font-light leading-snug max-w-xl">
-                Strategic brand consultancy <br />
-                <span className="text-primary/70 italic text-lg sm:text-2xl">crafting the visual heartbeat representing the world.</span>
-              </p>
+              <div className="flex flex-col gap-4">
+                <div className="text-[10px] uppercase tracking-[0.2em] text-primary">Noida, India / Global</div>
+                <p className="text-2xl font-light leading-snug">
+                  Strategic brand consultancy <br />
+                  <span className="text-primary/70 italic">crafting the visual heartbeat representing the world.</span>
+                </p>
+              </div>
               
-              <div className="flex gap-4 items-center">
-                <span className="w-12 h-[1px] bg-white/30"></span>
-                <span className="text-[10px] uppercase tracking-widest text-white/50 italic">©2025 DESIGN STUDIO</span>
+              <div className="flex gap-4 items-center opacity-30">
+                <span className="w-12 h-[1px] bg-white"></span>
+                <span className="text-[10px] uppercase tracking-widest italic">©2025 DESIGN STUDIO</span>
               </div>
             </motion.div>
 
             <motion.div 
-              className="flex flex-col items-start text-left"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 1 }}
+              className="w-full aspect-[4/5] lg:aspect-auto"
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 1, delay: 0.8 }}
             >
-              <div className="text-[10px] uppercase tracking-[0.2em] mb-2 text-primary">Noida, India</div>
-              <div className="h-[1px] w-32 bg-primary/30 mb-6 md:mb-8 self-start"></div>
-              <p className="text-[12px] uppercase tracking-widest leading-loose max-w-xs text-white/60">
-                Transforming how brands express themselves across modern media.
-              </p>
+              <div className="h-full">
+                <MotionFeed />
+              </div>
             </motion.div>
           </div>
         </div>
-
-        <motion.div 
-          className="lg:col-span-4 flex justify-center lg:justify-end mt-12 lg:mt-0"
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1, delay: 0.8 }}
-        >
-          <div className="scale-90 sm:scale-100 lg:scale-90 origin-center lg:origin-right">
-            <MotionFeed />
-          </div>
-        </motion.div>
       </div>
       
       {/* Background decorative element */}

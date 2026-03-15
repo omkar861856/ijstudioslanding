@@ -61,6 +61,15 @@ export default function MotionFeed() {
     });
   }, [currentIndex]);
 
+  const scrollToNext = useCallback(() => {
+    if (!containerRef.current) return;
+    const nextIndex = (currentIndex + 1) % videos.length;
+    containerRef.current.scrollTo({
+      top: nextIndex * containerRef.current.clientHeight,
+      behavior: "smooth"
+    });
+  }, [currentIndex]);
+
   return (
     <div className="relative h-[80vh] w-full max-w-[500px] mx-auto bg-black rounded-[40px] overflow-hidden border border-white/10 shadow-2xl">
       <div 
@@ -76,7 +85,7 @@ export default function MotionFeed() {
               ref={(el) => { videoRefs.current[index] = el; }}
               src={video.src}
               className="h-full w-full object-cover"
-              loop
+              onEnded={scrollToNext}
               muted
               playsInline
             />

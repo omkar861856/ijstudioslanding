@@ -28,10 +28,10 @@ export default function Contact() {
               
               <div className="mt-12 flex flex-col gap-4">
                 <a 
-                  href="mailto:hello@ijstudios.in" 
+                  href="mailto:hello@ijstories.in" 
                   className="text-2xl md:text-4xl font-bold uppercase hover:text-primary transition-colors inline-block"
                 >
-                  hello@ijstudios.in
+                  hello@ijstories.in
                 </a>
                 <div className="text-[10px] uppercase tracking-widest text-white/30">Noida, India / Noida (IST)</div>
               </div>
