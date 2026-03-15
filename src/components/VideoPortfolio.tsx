@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import ThreeDAxisCarousel from "./ThreeDAxisCarousel";
 
 const portfolioVideos = [
+  { mediaType: "video" as const, src: "/verticalvideoediting/Video-454.mp4" },
   { mediaType: "video" as const, src: "/verticalvideoediting/Video-489.mp4" },
   { mediaType: "video" as const, src: "/verticalvideoediting/Video-64.mp4" },
   { mediaType: "video" as const, src: "/verticalvideoediting/Video-692.mp4" },
