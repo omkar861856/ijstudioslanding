@@ -27,6 +27,19 @@ export default function TextVideoMask({
     setIsClient(true);
   }, []);
 
+  if (!isClient) {
+    return (
+      <div 
+        className="relative w-full h-full flex items-center justify-center overflow-hidden bg-black"
+        style={{ backgroundColor }}
+      >
+        <h1 className="text-white uppercase font-black tracking-tighter" style={{ fontSize }}>
+          {text}
+        </h1>
+      </div>
+    );
+  }
+
   return (
     <div 
       className="relative w-full h-full flex items-center justify-center overflow-hidden" 
@@ -34,8 +47,7 @@ export default function TextVideoMask({
     >
       <svg 
         className="absolute inset-0 w-full h-full pointer-events-none" 
-        aria-hidden="true"
-        style={{ width: 0, height: 0, position: 'absolute' }}
+        style={{ visibility: "hidden", position: "absolute", width: "100%", height: "100%" }}
       >
         <defs>
           <mask id={maskId} maskUnits="userSpaceOnUse">
@@ -60,20 +72,19 @@ export default function TextVideoMask({
           </mask>
         </defs>
       </svg>
-      {isClient && (
-        <video
-          src={videoSrc}
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="absolute inset-0 w-full h-full object-cover"
-          style={{
-            maskImage: `url(#${maskId})`,
-            WebkitMaskImage: `url(#${maskId})`,
-          } as React.CSSProperties}
-        />
-      )}
+      
+      <video
+        src={videoSrc}
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute inset-0 w-full h-full object-cover"
+        style={{
+          mask: `url(#${maskId})`,
+          WebkitMask: `url(#${maskId})`,
+        }}
+      />
     </div>
   );
 }
